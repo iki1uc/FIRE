@@ -7,9 +7,9 @@ Es dient als leichter Knotenpunkt für Final‑Interaktionen, Status‑Scans und
 
 ## Module
 
-- `index.html` – Portal + Status‑Scan  
-- `ID.html` – Identitätsmodul  
-- `time_3x11_scroll_zoom.html` – Zeitmodul (3×11)
+- **index.html** – Portal + Status‑Scan  
+- **ID.html** – Identitätsmodul  
+- **time_3x11_scroll_zoom.html** – Zeitmodul (3×11)
 
 ---
 
